@@ -1,0 +1,63 @@
+bunnyH 1.6.2   •   Windows x64
+
+Kurulum için bunnyH-Setup-1.6.2-x64.exe dosyasını aç.
+Taşınabilir kullanım için USB_Paket klasörünün tamamını kopyala ve
+içindeki bunnyH.exe dosyasını aç. İnternet gerekmez.
+
+Parkurlar
+Avlu’da çeşmelerin etrafından dolaş. Neon’da geniş virajlarda hızını koru.
+Adalar’da yükselen ve alçalan tahta platformlara dikkat et.
+Avlu 36, Dar Geçit 60, Kanyon 72, Sarnıç 48, Neon 84, Adalar 72,
+Fabrika 96 ve Lav 114 etap. Sol üstteki sarı ok sıradaki hedefi gösterir.
+Turkuaz platformlar kayıt noktası, damalı platform bitiştir.
+Sarnıç, Fabrika ve Lav'da hareketli platformlar var. Sarı pencerelerin ortasına
+doğru zıpla. Neon'daki turkuaz hız platformu seni sonraki hedefe yöneltir.
+Kanyon'da rampaya ortadan gir. Sarnıç'ta dört dar pencereden geçerken iniş noktanı önceden seç.
+
+Kontroller
+WASD ve fare ile hareket et. Otomatik zıplamada boşluğu basılı tut.
+Havada W'yi bırakıp A veya D ile aynı yönde fareyi çevir.
+Manuel zıplamayı Seçenekler menüsünden açabilirsin.
+R baştan, Q son kayıt noktasından başlatır. Esc duraklatır.
+P tek oyuncuda antrenmanı açar veya kapatır ve koşuyu sıfırlar.
+Antrenmanda zemindeyken Z konum kaydeder, X oraya döndürür.
+Antrenmanda rekor yazılmaz. G kendi en iyi koşunun hayaletini gösterir.
+İlk bitirişten sonra kayıt oluşur. En fazla bir saat kaydedilir.
+1.6 ile süreler ve Ghost kayıtları yeniden başlar. Eski süreler Legacy15 alanındadır.
+Turuncu çizgili basamaklar bastıktan 0,52 saniye sonra çöker, 2,4 saniyede yenilenir.
+Kapı, pencere ve döner kola çarparsan son kayıt noktasına dönersin.
+Kapı üstündeki ışık yeşile döndüğünde geç. Pencerenin altındaki kırmızı çizgiyi izle.
+
+Görünüm
+Ana menünün sağ altından SAS veya Phoenix seç. ESC menüsünde de değiştirebilirsin.
+Görüntü ayarlarında çözünürlüğe tıklayarak ekranına uygun boyutlar arasında geç.
+Tam ekranda çözünürlük 3D sahneyi etkiler. Menü ve yazılar doğal çözünürlükte kalır.
+Ana menüde I ile 3D envanter açılır. Fare tekerleği bıçağı döndürür.
+Eldiven düğmesi renk değiştirir. Elde incele ile seçimini gör.
+1–9 veya tekerlek bıçak değiştirir. C kaplama seçer. F inceleme yapar.
+Sol ve sağ tık farklı animasyonları oynatır.
+F10 dikey senkronizasyon, F11 tam ekran. Ayarlarda Hız, Dengeli ve
+Kalite profilleri, FPS sınırı, görüş açısı, sis, gölge ve yansıma bulunur.
+
+Yerel ağ
+16 kişilik oda için Sunucu Kur > LAN odası aç. Oda sahibi dahil en fazla 16 kişi.
+Diğer bilgisayarlarda Sunucu Bul > Tüm odalar > Bağlan.
+Aynı bilgisayarda ESC > Bu PC’den oyuncu ekle düğmesini her ek oyuncu için kullan.
+İki pencere zaten açıksa ilkinde ESC ve Parkuru yerel ağa aç, diğerinde
+Sunucu Bul > Bu bilgisayar > Bağlan seç. Alt+Tab ile pencereler arasında geç.
+Oyuncu adını sol alttaki profilinden değiştir. Yıldız ile odaları favorilere ekle.
+Açılan pencere otomatik bağlanır. TAB ile listeyi gör, karakterleri görmek için biraz uzaklaş.
+Her pencere kendi profilini kullanır. Yalnızca odaktaki pencereyi kontrol edebilirsin.
+Tüm oyuncular 1.6.2 kullanmalı. Sunucu Kur ile seçtiğin haritayı aç.
+Diğer oyuncular Sunucu Bul ile katılır. Listede görünmezse sunucunun
+yerel IPv4 adresini IP ile ara alanına yaz. En fazla 16 kişi bağlanır.
+T sohbeti açar, Enter gönderir, Esc iptal eder. F7 izleyici moduna
+geçer ve geri döner. İzlerken boşluk oyuncuyu değiştirir.
+Oda sahibi F6 ile geri sayımlı yarış başlatır. Tekrar F6 yeni tur açar.
+Yarışta süre menüde de ilerler, R devre dışıdır. Tab sıralamayı gösterir.
+Sunucu oyundan ayrıldığında oda kapanır. UDP 47881 kullanılır.
+Güvenlik duvarı sorarsa yalnızca güvendiğin özel ağda izin ver.
+Sohbet ve süreler yerel ağda açık iletilir. Hile koruması yoktur.
+
+Ayarlar ve Ghost dosyaları %LOCALAPPDATA%\bunnyH içinde saklanır.
+

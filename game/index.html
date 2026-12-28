@@ -1,0 +1,30 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>bunnyH • Kumtaşı</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#12202a;color:#fff;font:16px 'Segoe UI',sans-serif;overflow:hidden;user-select:none}canvas,#menu,#hud{position:fixed;inset:0;width:100%;height:100%}
+#menu{background:linear-gradient(90deg,#08131efa,#08131edb 27%,transparent 79%);display:flex;align-items:center;padding-left:7vw}
+main{width:365px;max-height:96vh;overflow:auto;padding:10px 6px}
+h1{font:bold italic 78px/1 Arial;letter-spacing:-6px;margin:12px 0 22px}em,b{color:#53efd1}
+small,label{font-size:11px;font-weight:700;letter-spacing:2px;color:#bdcbd3}label{display:block;margin:15px 0 7px}
+input,select,button{font:600 15px 'Segoe UI';color:white;width:100%;border:1px solid #ffffff36;background:#192936;border-radius:6px;padding:12px}
+button{cursor:pointer;background:#55f0ce;color:#07221e;margin:22px 0 10px;border:none;font-weight:800;font-size:17px}button:hover{background:#a2ffe6}button:disabled{opacity:.6}
+.row{display:flex;gap:12px}.row>div{flex:1}p{font-size:13px;line-height:1.8;color:#d2dce2}
+#lan{color:#62efd2;user-select:text;font:14px monospace}#hud{text-shadow:0 2px 5px #0009;pointer-events:none}
+#timer,#speed,#cross,#hint,#end,#board{position:absolute;left:50%;transform:translateX(-50%);text-align:center}
+#timer,#speed{font:700 31px Consolas;top:4%;background:#091521bb;padding:9px 20px;border-radius:8px}
+#speed{top:auto;bottom:6%;font-size:26px}#cross{top:50%;transform:translate(-50%,-50%);width:5px;height:5px;background:white;border-radius:50%;box-shadow:0 0 3px black}
+#hint{bottom:1.5%;font-size:13px}#status,#room{position:absolute;top:4%;left:3%;padding:14px 20px;background:#091521bb;border-radius:7px;font-weight:600}
+#room{left:auto;right:3%}#board,#end{top:28%;padding:28px 45px;background:#091521f5;border-radius:12px;font:18px/2 Consolas;white-space:pre;min-width:420px}
+#end{font:bold 24px/1.7 'Segoe UI'}[hidden]{display:none!important}#error{color:#ffbf65}
+@media(max-height:720px){main{zoom:.85}}main{scrollbar-width:thin;scrollbar-color:#42706e transparent}</style>
+<canvas id="scene"></canvas>
+<div id="hud" hidden><div id="timer"></div><div id="status"></div><div id="room"></div><div id="speed"></div><div id="cross"></div><div id="hint">R · Yeniden başla　 Q · Kayıt noktası　 F · İncele　 TAB · Sıralama　 ESC · Menü</div><div id="end" hidden></div><div id="board" hidden></div></div>
+<div id="menu"><main><small><b>01</b>　 /　 KUMTAŞI　　 •　　 LAN</small><h1>bunny<em>H</em></h1>
+<label>OYUNCU ADI</label><input id="nick" maxlength="16" value="ufuk">
+<label>PARKUR　 /　 24 ATLAYIŞ</label><select id="map"><option>Avlu　 ·　 Kolay</option><option>Dar Geçit　 ·　 Zor</option></select>
+<div class="row"><div><label>BIÇAK</label><select id="weapon"><option>Kelebek</option><option>Klasik</option></select></div><div><label>HASSASİYET</label><input type="range" id="sens" min="3" max="35" value="14"></div></div>
+<button id="play" disabled>Yükleniyor…</button><div id="error"></div>
+<p><b>W A S D</b>　 Hareket　　 <b>BOŞLUK</b>　 Otomatik zıpla<br>Önce W ile hızlan. Havada W’yi bırakıp A ile sola, D ile sağa dönerken fareyi aynı yöne kaydır.</p>
+<label>ARKADAŞLARIN İÇİN LAN ADRESİ</label><div id="lan"></div>
+</main></div>
+<script src="/mdl.js"></script><script src="/run.js"></script><script src="/view.js"></script><script src="/main.js"></script></html>
+

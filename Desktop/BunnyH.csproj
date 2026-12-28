@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<OutputType>WinExe</OutputType>
+<TargetFramework>net9.0-windows</TargetFramework>
+<UseWindowsForms>true</UseWindowsForms>
+<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+<ImplicitUsings>enable</ImplicitUsings>
+<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+<RuntimeFrameworkVersion>9.0.20</RuntimeFrameworkVersion>
+<SelfContained>true</SelfContained>
+<NuGetAudit>false</NuGetAudit>
+<Version>1.6.2</Version>
+<ApplicationIcon>bunnyH.ico</ApplicationIcon>
+<AssemblyName>bunnyH</AssemblyName>
+</PropertyGroup>
+<ItemGroup><EmbeddedResource Include="pool.png" LogicalName="pool.png"/><EmbeddedResource Include="bunnyH.ico" LogicalName="app.ico"/><Content Include="Data/*.bin" CopyToOutputDirectory="PreserveNewest"/></ItemGroup>
+</Project>
